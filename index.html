@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MT Mobile Parts & Tools | ایم ٹی موبائل پارٹس اینڈ ٹولز</title>
+    <meta name="description" content="MT Mobile Parts & Tools - Best quality mobile LCD panels, cameras, tools and flex cables in Burewala.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Offer Banner -->
+    <div class="offer-banner">
+        OFFER Avail NOW | Use Coupon Code: <span style="text-decoration: underline;">MTM10</span> for 10% Discount!
+    </div>
+
+    <!-- Language Switcher -->
+    <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLanguage('ur')">اردو</button>
+        <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="logo.png" alt="MT Mobile Logo" id="main-logo">
+                <span class="logo-text">MT MOBILE PARTS & TOOLS</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#iphone-panels-sec">iPhone پینل</a></li>
+                <li><a href="#android-panels-sec">Android پینل</a></li>
+                <li><a href="#cameras">کیمراز</a></li>
+                <li><a href="#tools">ٹولز</a></li>
+                <li><a href="#flex">فلیکس کیبلز</a></li>
+                <li><a href="#contact">رابطہ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Slider Section -->
+        <section class="hero-slider">
+            <div class="slider-container" id="slider">
+                <div class="slide">
+                    <img src="iphone.png" alt="Mobile Panels">
+                    <div class="slide-content">
+                        <h1>اعلیٰ معیار کے پینلز</h1>
+                        <p>iPhone اور Android کے تمام ماڈلز دستیاب ہیں</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="cameras.png" alt="Camera Modules">
+                    <div class="slide-content">
+                        <h1>اوریجنل موبائل کیمراز</h1>
+                        <p>iPhone اور تمام اینڈرائڈ برانڈز کے کیمراز</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="tools.png" alt="Microscope and Tools">
+                    <div class="slide-content">
+                        <h1>پروفیشنل ریپیئرنگ ٹولز</h1>
+                        <p>مائیکروسکوپ، ہیٹ گن اور جدید ٹولز</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="flex.png" alt="Flex Cables">
+                    <div class="slide-content">
+                        <h1>فلیکس کیبلز اور سپیئر پارٹس</h1>
+                        <p>ہر قسم کی چارجنگ اور ڈسپلے فلیکس دستیاب ہے</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots" id="dots"></div>
+        </section>
+
+        <!-- iPhone Panels Section -->
+        <section id="iphone-panels-sec" class="category-section">
+            <div class="section-header">
+                <h2>آئی فون پینلز (iPhone Panels)</h2>
+            </div>
+            <div class="product-grid" id="iphone-panels">
+                <!-- iPhone panels injected by JS -->
+            </div>
+        </section>
+
+        <!-- Android Panels Section -->
+        <section id="android-panels-sec" class="category-section">
+            <div class="section-header">
+                <h2>اینڈرائڈ پینلز (Android Panels)</h2>
+            </div>
+            <div class="product-grid" id="android-panels">
+                <!-- Android panels injected by JS -->
+            </div>
+        </section>
+
+        <!-- Cameras Section -->
+        <section id="cameras" class="category-section">
+            <div class="section-header">
+                <h2>موبائل کیمراز (Camera Modules)</h2>
+            </div>
+            <div class="product-grid" id="camera-list">
+                <!-- Cameras injected by JS -->
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section id="tools" class="category-section">
+            <div class="section-header">
+                <h2>ریپیئرنگ ٹولز (Repair Tools)</h2>
+            </div>
+            <div class="product-grid" id="tools-list">
+                <!-- Tools injected by JS -->
+            </div>
+        </section>
+
+        <!-- Flex Cables Section -->
+        <section id="flex" class="category-section">
+            <div class="section-header">
+                <h2>فلیکس کیبلز (Flex Cables)</h2>
+            </div>
+            <div class="product-grid" id="flex-list">
+                <!-- Flex cables injected by JS -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2 id="contact-title">رابطہ کریں</h2>
+                    <p><i data-lucide="map-pin"></i> <span id="address-text">العزیز مارکیٹ، کالج روڈ، بورے والا</span></p>
+                    <p>🟢 WhatsApp: +92 306 4949909</p>
+                    <p>🟢 WhatsApp: +92 321 6995874</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/mtmobilesofficial" target="_blank" class="social-icon fb">
+                            <i data-lucide="facebook"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.tiktok.com/@mt.mobilesparts" target="_blank" class="social-icon tt">
+                            <i data-lucide="music-2"></i>
+                            <span>TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3 id="footer-shop-name">ایم ٹی موبائل پارٹس اینڈ ٹولز</h3>
+                <p id="footer-address">العزیز مارکیٹ، کالج روڈ، بورے والا</p>
+            </div>
+            <div class="footer-links">
+                <a href="#iphone-panels-sec">پینل</a>
+                <a href="#tools">ٹولز</a>
+                <a href="#cameras">کیمراز</a>
+                <a href="#flex">فلیکس کیبلز</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MT Mobile Parts & Tools. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
